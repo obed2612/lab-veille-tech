@@ -1,0 +1,23 @@
+DuckDB 2.0.1 | lignes démo : 200,000
+Agrégation DuckDB SQL direct CSV : 131.9 ms
+Agrégation pandas équivalente    : 47.8 ms
+
+Top 5 devise/canal :
+devise_cible  canal   nb  total_converti  moyenne
+         GBP mobile 9635     27983748.93  2904.38
+         CAD    web 9562     27845708.66  2912.12
+         CAD mobile 9622     27800059.50  2889.22
+         USD    web 9582     27762467.69  2897.36
+         JPY    web 9608     27707231.70  2883.77
+
+Meilleur jour par devise cible :
+      date devise_cible     total  rang
+2026-09-22          JPY 388370.79     1
+2026-04-13          CAD 375925.50     1
+2026-09-14          EUR 357271.20     1
+2026-05-20          USD 353345.38     1
+2026-04-06          GBP 334527.67     1
+2026-08-27          AUD 334117.56     1
+2026-07-06          CHF 331071.75     1
+
+CSV 10.5 Mo -> Parquet 3.89 Mo
